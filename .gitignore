@@ -1,0 +1,43 @@
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# dependencies
+node_modules/
+
+# build files
+dist/
+build/
+
+# environment variables
+.env
+.env.local
+.env.production
+
+# editor
+.idea/
+.claude/
+
+# logs
+logs
+*.log
+
+# OS files
+.DS_Store
+
+# lock files (keep only one)
+bun.lockb
+
+# Supabase
+.supabase/
+.sfdx/
+
+# backend uploads if any
+uploads/
